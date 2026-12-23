@@ -1,0 +1,13 @@
+[
+ { "Entry": "mainwindow.baml", "From": "小米电脑管家", "To": "Xiaomi PC Manager" },
+ { "Entry": "startup/startupsplashwindow.baml", "From": "小米电脑管家", "To": "Xiaomi PC Manager" },
+ { "Entry": "controlcenter/views/controlcenterwindow.baml", "From": "控制中心", "To": "Центр управления" },
+ { "Entry": "controlcenter/views/mainviewpage.baml", "From": "编辑与排序", "To": "Изменить порядок" },
+ { "Entry": "controlcenter/views/mainviewpage.baml", "From": "完成", "To": "Готово" },
+ { "Entry": "controlcenter/views/mainviewpage.baml", "From": "暂无可添加功能", "To": "Нет доступных функций для добавления" },
+ { "Entry": "controlcenter/views/subviews/padshareedgeteachingpage.baml", "From": "继续向边缘移动指针开始共享，实现电脑与平板的跨端操作", "To": "Продолжайте вести курсор к краю, чтобы начать совместную работу с ПК и планшетом" },
+ { "Entry": "notifications/appupdatenotificationcontrol.baml", "From": "立即更新", "To": "Обновить" },
+ { "Entry": "notifications/appupdatenotificationcontrol.baml", "From": "跳过此版本", "To": "Пропустить эту версию" },
+ { "Entry": "notifications/appupdatenotificationcontrol.baml", "From": "不再提示", "To": "Больше не напоминать" },
+ { "Entry": "notifications/earphonenotificationcontrol.baml", "From": "断开", "To": "Отключить" }
+]

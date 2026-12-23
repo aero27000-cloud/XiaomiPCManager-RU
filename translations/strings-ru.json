@@ -1,0 +1,2686 @@
+[
+ {
+  "Key": "ControlCenter_ConnectFailed",
+  "Value": "Не удалось подключиться"
+ },
+ {
+  "Key": "DriverInstallNow",
+  "Value": "Установить сейчас"
+ },
+ {
+  "Key": "MiTrust_VerifyPinContent",
+  "Value": "Введите пароль компьютера или отпечаток пальца, чтобы доверять \"{0}\""
+ },
+ {
+  "Key": "Func_Recorder",
+  "Value": "Диктофон"
+ },
+ {
+  "Key": "PadShare_DesP2PNotAvailable",
+  "Value": "Убедитесь, что Bluetooth и WLAN включены на обоих устройствах"
+ },
+ {
+  "Key": "MiDrop_CreateTaskFailed",
+  "Value": "Не удалось создать задачу отправки"
+ },
+ {
+  "Key": "MiDrop_KeepSending",
+  "Value": "Продолжить отправку"
+ },
+ {
+  "Key": "MiDrop_DeviceBallBusy",
+  "Value": "Устройство занято"
+ },
+ {
+  "Key": "NetCollab_AdviseSwitchContent",
+  "Value": "Ваш ПК будет использовать точку доступа подключенного устройства для более плавной совместной работы. Это может увеличить расход заряда батареи телефона или планшета."
+ },
+ {
+  "Key": "ClipboardGuideContent",
+  "Value": "1. Найдите и откройте новый буфер обмена в системном трее или Центре управления, чтобы просмотреть и вставить содержимое, скопированное с этого устройства или ближайших устройств.\n2. Буфер обмена поддерживает текст, форматированный текст, изображения и файлы."
+ },
+ {
+  "Key": "PadShare_DesSuspendInWork",
+  "Value": "Соединение потеряно, пожалуйста, переподключитесь"
+ },
+ {
+  "Key": "NetCollab_Disconnected",
+  "Value": "Сетевое взаимодействие отключено"
+ },
+ {
+  "Key": "Firewall_RepairTitle",
+  "Value": "Отсутствует правило брандмауэра"
+ },
+ {
+  "Key": "Handoff_InstallTitleFail",
+  "Value": "Приложение не установлено"
+ },
+ {
+  "Key": "Earphone_Disconnected",
+  "Value": "Отключено"
+ },
+ {
+  "Key": "MiTrust_AuthAISearchTitle",
+  "Value": "Авторизуйте AI Search на телефоне"
+ },
+ {
+  "Key": "EyeProtection_NormalMode",
+  "Value": "Использовать одинаковую интенсивность защиты зрения во всех сценариях"
+ },
+ {
+  "Key": "CameraException_WithoutWhiteName",
+  "Value": "Это устройство не поддерживается"
+ },
+ {
+  "Key": "MiDrop_ReceiveRequestPending",
+  "Value": "Подготовка к приёму..."
+ },
+ {
+  "Key": "MiDrop_SelectFileToSend",
+  "Value": "Выберите файлы для отправки"
+ },
+ {
+  "Key": "MiDrop_ReceivingFilesCountImage",
+  "Value": "Получение изображений: {0}..."
+ },
+ {
+  "Key": "DeviceDetail_PadCastExtend",
+  "Value": "Расширить экран на планшет"
+ },
+ {
+  "Key": "MiDrop_ReceivingFilesCountVideo",
+  "Value": "Получение видео: {0}..."
+ },
+ {
+  "Key": "PadCooperation_DesFolderDragged",
+  "Value": "Передача папок перетаскиванием не поддерживается."
+ },
+ {
+  "Key": "Handoff_InstallConfirm",
+  "Value": "Скачать и установить"
+ },
+ {
+  "Key": "IotWifiDisconnectTipInfoToolTip",
+  "Value": "Вы больше не будете получать напоминания об отключении сети\nДругой путь: Инструменты > Xiaomi Network Module"
+ },
+ {
+  "Key": "Func_SubtitleTranscription",
+  "Value": "Субтитр"
+ },
+ {
+  "Key": "ExitConfirm_NoMoreTip",
+  "Value": "Больше не показывать"
+ },
+ {
+  "Key": "LowPowerNotification_Enable",
+  "Value": "Включить сейчас"
+ },
+ {
+  "Key": "DriverBiosPendingContent",
+  "Value": "Оптимизация драйверов {0} завершена. Скоро будет установлен драйвер BIOS..."
+ },
+ {
+  "Key": "PadCooperation_TitleTransferInterrupted",
+  "Value": "Передача прервана"
+ },
+ {
+  "Key": "DeviceCenter_ConnectError",
+  "Value": "Не удалось подключиться"
+ },
+ {
+  "Key": "Func_SystemAccelerate",
+  "Value": "Ускорить"
+ },
+ {
+  "Key": "MiDrop_DeviceTypePhone",
+  "Value": "Телефон"
+ },
+ {
+  "Key": "Func_MeetingNoiseReduction",
+  "Value": "Шумодав"
+ },
+ {
+  "Key": "MiDrop_ReceiveFailed",
+  "Value": "Ошибка приёма"
+ },
+ {
+  "Key": "DeviceDetail_PadCastClone",
+  "Value": "Транслировать экран на планшет"
+ },
+ {
+  "Key": "PadShare_DesCheckNetwork",
+  "Value": "Убедитесь, что оба устройства подключены к одной локальной сети"
+ },
+ {
+  "Key": "Miracast_AmdGraphicsNotReadyContent",
+  "Value": "Включите графику AMD в Диспетчере устройств > Видеоадаптеры и повторите попытку."
+ },
+ {
+  "Key": "PadShare_TitleFileTransferFailed",
+  "Value": "Не удалось передать файл"
+ },
+ {
+  "Key": "MiDrop_Available",
+  "Value": "Доступно"
+ },
+ {
+  "Key": "DeviceDetail_PadCastExtendPositionLeft",
+  "Value": "слева"
+ },
+ {
+  "Key": "TrayMenu_RemoteControlLoginXiaomiAccount",
+  "Value": "Удалённое управление — войдите в Xiaomi account"
+ },
+ {
+  "Key": "Handoff_CancelTransfer",
+  "Value": "Отменить передачу"
+ },
+ {
+  "Key": "MiDrop_SearchHint",
+  "Value": "Убедитесь, что на другом устройстве включён Mi Share"
+ },
+ {
+  "Key": "FirstPowerSaveNotification_CancelCountdown",
+  "Value": "Отмена ({0} с)"
+ },
+ {
+  "Key": "ExitConfirm_Title",
+  "Value": "Подтверждение выхода"
+ },
+ {
+  "Key": "EyeProtection_SetFailedTitle",
+  "Value": "Не удалось применить настройки"
+ },
+ {
+  "Key": "PadCooperation_TitleAmdGraphicsNotReady",
+  "Value": "Не удалось подключиться к планшету. Графика AMD отключена"
+ },
+ {
+  "Key": "MiDrop_DeviceTypePad",
+  "Value": "Планшет"
+ },
+ {
+  "Key": "MiDrop_TerminateSending",
+  "Value": "Остановить отправку"
+ },
+ {
+  "Key": "DeviceCenter_Connected",
+  "Value": "Подключено"
+ },
+ {
+  "Key": "Telephony_MicDeviceErrorContent",
+  "Value": "Микрофон недоступен. Устраните проблему и повторите попытку"
+ },
+ {
+  "Key": "PadShare_DesAlreadyConnect",
+  "Value": "Планшет уже подключён к другому устройству"
+ },
+ {
+  "Key": "DeviceDetail_EarphoneLeft",
+  "Value": "Левый"
+ },
+ {
+  "Key": "DeviceDetail_EarphoneCase",
+  "Value": "Зарядный кейс"
+ },
+ {
+  "Key": "MiDrop_Receive",
+  "Value": "Принять"
+ },
+ {
+  "Key": "Handoff_StatusPaused",
+  "Value": "Приостановлено"
+ },
+ {
+  "Key": "ClipboardError_RemoteDeviceApiInUseTitle",
+  "Value": "На другом устройстве включена точка доступа. Отключите её и повторите попытку."
+ },
+ {
+  "Key": "MiDrop_BleError",
+  "Value": "Не удалось подключиться по Bluetooth. Ожидающая передача отменена. Проверьте Bluetooth на обоих устройствах и повторите попытку"
+ },
+ {
+  "Key": "Common_Cancel",
+  "Value": "Отмена"
+ },
+ {
+  "Key": "PadCooperation_DesDragEmptyFileList",
+  "Value": "Не удалось получить этот файл."
+ },
+ {
+  "Key": "MiDrop_ViewFile",
+  "Value": "Просмотреть файл"
+ },
+ {
+  "Key": "Func_Notepad",
+  "Value": "Блокнот"
+ },
+ {
+  "Key": "RunPinAppConflict",
+  "Value": "Устройство занято, повторите попытку позже"
+ },
+ {
+  "Key": "VerifyCode_DeviceHint",
+  "Value": "Проверьте код на"
+ },
+ {
+  "Key": "CameraException_MiJiaServerNotAvailable",
+  "Value": "Превышено максимальное число подключений"
+ },
+ {
+  "Key": "Miracast_DeviceBusy",
+  "Value": "Устройство занято"
+ },
+ {
+  "Key": "MiDrop_OtherDevices",
+  "Value": "Другие устройства"
+ },
+ {
+  "Key": "NetCollab_ConnectTitle",
+  "Value": "Подключиться к точке доступа {0}"
+ },
+ {
+  "Key": "MiDrop_CancelReceiveFailed",
+  "Value": "Не удалось отменить приём. Повторите попытку"
+ },
+ {
+  "Key": "MiTrust_AuthingTitle",
+  "Value": "Подтвердите на телефоне"
+ },
+ {
+  "Key": "DeviceCenter_OpenWifiBluetooth",
+  "Value": "Включить сейчас"
+ },
+ {
+  "Key": "MiDrop_TransferFailed",
+  "Value": "Во время передачи произошла ошибка. Повторите попытку"
+ },
+ {
+  "Key": "MiDrop_HelpTitle",
+  "Value": "Справка"
+ },
+ {
+  "Key": "TrayMenu_RemoteControlNotConnected",
+  "Value": "Удалённое управление — нет подключения"
+ },
+ {
+  "Key": "Cancel",
+  "Value": "Отмена"
+ },
+ {
+  "Key": "MiDrop_ReceiveIncompleteTitle",
+  "Value": "Приём файла не завершён"
+ },
+ {
+  "Key": "TrayIcon_Tooltip",
+  "Value": "Xiaomi PC Manager"
+ },
+ {
+  "Key": "Miracast_DeviceInterconnectionTitle",
+  "Value": "Взаимодействие устройств"
+ },
+ {
+  "Key": "VerifyCode_ErrorHint",
+  "Value": "Неверный код. Проверьте ещё раз на"
+ },
+ {
+  "Key": "MiDrop_SenderCancelledTransfer",
+  "Value": "Отправитель отменил передачу"
+ },
+ {
+  "Key": "PadCooperation_DesDragTransferError",
+  "Value": "Файл изменился, например был переименован или удалён. Передайте его снова."
+ },
+ {
+  "Key": "DeviceDetail_TvCastExtendDescription",
+  "Value": "Вытащите экран с {0} стороны экрана"
+ },
+ {
+  "Key": "Miracast_ChannelOccupiedTitle",
+  "Value": "Не удалось транслировать на ТВ. Точка доступа используется"
+ },
+ {
+  "Key": "PadCooperation_DesNetworkChum",
+  "Value": "Сеть нестабильна. Проверьте сеть или отключитесь и повторите попытку."
+ },
+ {
+  "Key": "DriverRestartLater",
+  "Value": "Перезапустить позже"
+ },
+ {
+  "Key": "MiTrust_AuthRiskTimeoutContent",
+  "Value": "Прошло более 7 дней с вашего последнего входа. Откройте \"{0}\" и введите пароль блокировки экрана, чтобы доверять этому компьютеру"
+ },
+ {
+  "Key": "MiDrop_TransferringFiles",
+  "Value": "Передача файлов: {0}..."
+ },
+ {
+  "Key": "MiTrust_GotIt",
+  "Value": "Понятно"
+ },
+ {
+  "Key": "MiTrust_AuthRejectTitle",
+  "Value": "Телефон запретил доступ к файлам"
+ },
+ {
+  "Key": "Func_XiaomiAISearch",
+  "Value": "ИИ-поиск"
+ },
+ {
+  "Key": "DriverRestartTitle",
+  "Value": "Обновление драйверов завершено"
+ },
+ {
+  "Key": "MiDrop_EstablishingConnection",
+  "Value": "Установка подключения..."
+ },
+ {
+  "Key": "Ns_SpeakerSubtitle",
+  "Value": "Снижение окружающего шума при воспроизведении через динамик для более четких звонков"
+ },
+ {
+  "Key": "MiDrop_DeviceBallSendCanceled",
+  "Value": "Отправка отменена"
+ },
+ {
+  "Key": "MiTrust_VerifyFailedTitle",
+  "Value": "Подтвердите на телефоне"
+ },
+ {
+  "Key": "NfcShare_Succeeded",
+  "Value": "Получено файлов: {1} от {0}"
+ },
+ {
+  "Key": "Miracast_NeedModifySettingTitle",
+  "Value": "Не удалось транслировать на ТВ. Измените настройки графики и повторите попытку"
+ },
+ {
+  "Key": "CameraException_PermissionPrompt",
+  "Value": "После авторизации это устройство сможет использовать камеру \"{0}\" для фото- и видеосъемки."
+ },
+ {
+  "Key": "Ns_SpeakerTitle",
+  "Value": "Шумоподавление динамика"
+ },
+ {
+  "Key": "Miracast_OpenDisplaySettings",
+  "Value": "Открыть параметры экрана"
+ },
+ {
+  "Key": "LowBatteryNotification_Title",
+  "Value": "Заряд устройства ниже 30%"
+ },
+ {
+  "Key": "MiDrop_ReceiveNotificationTitleLivePhoto",
+  "Value": "Получить {0} живых фото"
+ },
+ {
+  "Key": "DeviceDetail_TvCloneCastOpened",
+  "Value": "Трансляция экрана на ТВ"
+ },
+ {
+  "Key": "EyeProtection_SetFailedContent",
+  "Value": "Повторите попытку позже"
+ },
+ {
+  "Key": "Miracast_WindowSelectDescription",
+  "Value": "Выберите окно для трансляции на {0}"
+ },
+ {
+  "Key": "DeviceDetail_PadCastExtendDescription",
+  "Value": "Вытащите экран с {0} стороны экрана"
+ },
+ {
+  "Key": "MiDrop_DeviceBallSendFailedStatus",
+  "Value": "Ошибка передачи"
+ },
+ {
+  "Key": "DeviceCenter_ConnectFailedRetry",
+  "Value": "Не удалось подключиться. Повторите попытку."
+ },
+ {
+  "Key": "DeviceCenter_ViewHelp",
+  "Value": "Открыть справку"
+ },
+ {
+  "Key": "MiDrop_BluetoothWifiOffHint",
+  "Value": "Включите, чтобы находить устройства поблизости и использовать Mi Share"
+ },
+ {
+  "Key": "MiDrop_DeviceBallSendPeerCanceled",
+  "Value": "Отменено на другом устройстве"
+ },
+ {
+  "Key": "NetCollab_AutoConnect",
+  "Value": "Подключаться автоматически в следующий раз"
+ },
+ {
+  "Key": "VerifyCode_Second",
+  "Value": "секунд)"
+ },
+ {
+  "Key": "CameraException_MiJiaDeviceCalling",
+  "Value": "Камера используется во время звонка и временно недоступна"
+ },
+ {
+  "Key": "PadCooperation_TitleDisconnected",
+  "Value": "Соединение прервано"
+ },
+ {
+  "Key": "Func_Calculator",
+  "Value": "Калькулятор"
+ },
+ {
+  "Key": "NetCollab_Cancel",
+  "Value": "Отмена"
+ },
+ {
+  "Key": "ControlCenter_XiaoaiDownloadMessage",
+  "Value": "Xiao Ai не установлен. Скачать сейчас?"
+ },
+ {
+  "Key": "PadShare_DesGraphicIntel",
+  "Value": "Проверьте состояние драйвера графики Intel в Диспетчере устройств"
+ },
+ {
+  "Key": "DeviceDetail_PadCastExtendPositionRight",
+  "Value": "справа"
+ },
+ {
+  "Key": "DeviceDetail_EarphoneRight",
+  "Value": "Справа"
+ },
+ {
+  "Key": "DistFile_BusinessQuickDraw",
+  "Value": "Быстрое рисование между устройствами"
+ },
+ {
+  "Key": "MiDrop_ReceiveCancelled",
+  "Value": "Приём отменён"
+ },
+ {
+  "Key": "PadShare_DesOffline",
+  "Value": "Убедитесь, что планшет включён и подключён к сети"
+ },
+ {
+  "Key": "PadCooperation_TitleVersionNotSupported",
+  "Value": "Обновите систему планшета"
+ },
+ {
+  "Key": "MiTrust_VerifyFailedContent",
+  "Value": "Откройте \"{0}\" и введите правильный пароль блокировки экрана"
+ },
+ {
+  "Key": "Earphone_CloudConnecting",
+  "Value": "Подключение через Mi Cloud"
+ },
+ {
+  "Key": "Account_MenuLogout",
+  "Value": "Выйти"
+ },
+ {
+  "Key": "NetCollab_PhoneConnectContent",
+  "Value": "Поблизости нет доступной сети. Можно включить точку доступа."
+ },
+ {
+  "Key": "MiDrop_DeviceBallReceiveCompleted",
+  "Value": "Завершено"
+ },
+ {
+  "Key": "DeviceCenter_CameraSyntheticTitle",
+  "Value": "Объединить с камерой этого ПК"
+ },
+ {
+  "Key": "PadShare_DesGraphicSetting",
+  "Value": "Отключите аппаратное ускорение в настройках графики"
+ },
+ {
+  "Key": "MiDrop_DeviceBallSendCompleted",
+  "Value": "Завершено"
+ },
+ {
+  "Key": "MiDrop_TransferListTitle",
+  "Value": "Список передач"
+ },
+ {
+  "Key": "MiDrop_ScanningDevices",
+  "Value": "Поиск устройств поблизости..."
+ },
+ {
+  "Key": "TrayMenu_RemoteControlModuleError",
+  "Value": "Удалённое управление — ошибка модуля"
+ },
+ {
+  "Key": "MiracastMiDropConflict_Title",
+  "Value": "Остановить передачу файлов?"
+ },
+ {
+  "Key": "DistFile_GotIt",
+  "Value": "Понятно"
+ },
+ {
+  "Key": "CameraInfo_Title",
+  "Value": "Функция камеры"
+ },
+ {
+  "Key": "Func_PortraitCenter",
+  "Value": "Центр портретов"
+ },
+ {
+  "Key": "DeviceCenter_BluetoothOffDes",
+  "Value": "Включите Bluetooth для подключения устройств поблизости"
+ },
+ {
+  "Key": "BatteryMode_Decepticon",
+  "Value": "Ultra"
+ },
+ {
+  "Key": "Func_LiveCaption",
+  "Value": "Live-субтитры"
+ },
+ {
+  "Key": "BatteryMode_Performance",
+  "Value": "Производительность"
+ },
+ {
+  "Key": "FirstPowerSaveNotification_ConfirmOpen",
+  "Value": "Подтвердить"
+ },
+ {
+  "Key": "NfcShare_Reject",
+  "Value": "Отклонить"
+ },
+ {
+  "Key": "DeviceDetail_CarAutoConnectDescription",
+  "Value": "Автоподключение при нахождении в зоне Bluetooth автомобиля"
+ },
+ {
+  "Key": "NetCollab_ConnectFailed",
+  "Value": "Не удалось подключиться"
+ },
+ {
+  "Key": "MiDrop_OtherDevicesGroup",
+  "Value": "Другие устройства"
+ },
+ {
+  "Key": "Func_KeyboardMouseShare",
+  "Value": "Периферия"
+ },
+ {
+  "Key": "DeviceDetail_TvWindowCast",
+  "Value": "Трансляция окна или приложения на ТВ"
+ },
+ {
+  "Key": "PerformanceMode_ServiceUnavailable",
+  "Value": "Режим производительности сейчас недоступен"
+ },
+ {
+  "Key": "MiDrop_ChannelOccupied",
+  "Value": "Отключите мобильную точку доступа или беспроводную проекцию и повторите попытку"
+ },
+ {
+  "Key": "DeviceDetail_RingFailed",
+  "Value": "Не удалось подать сигнал. Повторите попытку"
+ },
+ {
+  "Key": "DeviceDetail_TvWindowCastOpened",
+  "Value": "Трансляция окна или приложения на ТВ"
+ },
+ {
+  "Key": "DeviceCenter_Searching",
+  "Value": "Поиск устройств"
+ },
+ {
+  "Key": "NetCollab_PhoneAutoConnectContent",
+  "Value": "Автоматически подключаться в следующий раз: когда устройство, вошедшее в ту же учётную запись, остаётся без сети и ему нужен интернет, автоматически включать точку доступа телефона и подключаться. Это можно отключить в настройках взаимодействия устройств на телефоне."
+ },
+ {
+  "Key": "Ns_ExternalTip",
+  "Value": "Настройки шумоподавления недоступны при подключении внешних устройств"
+ },
+ {
+  "Key": "MiDrop_HelpSendTitle",
+  "Value": "Выберите устройство для отправки файлов"
+ },
+ {
+  "Key": "DriverRestartNow",
+  "Value": "Перезагрузить сейчас"
+ },
+ {
+  "Key": "CameraException_MiJiaDeviceCallingTitle",
+  "Value": "Не удалось подключить камеру"
+ },
+ {
+  "Key": "VerifyCode_ViewHint",
+  "Value": "("
+ },
+ {
+  "Key": "EyeProtection_PageTitle",
+  "Value": "Защита для глаз"
+ },
+ {
+  "Key": "DistFile_Confirm",
+  "Value": "Подтвердить"
+ },
+ {
+  "Key": "Account_MenuManage",
+  "Value": "Учёт"
+ },
+ {
+  "Key": "MiDrop_SendSuccessImage",
+  "Value": "{0} изображений успешно отправлено"
+ },
+ {
+  "Key": "DeviceDetail_TvCastExtendPositionLeftTop",
+  "Value": "сверху слева"
+ },
+ {
+  "Key": "MiDrop_ReceivingFilesCount",
+  "Value": "Получение файлов: {0}..."
+ },
+ {
+  "Key": "Handoff_ResumeDownload",
+  "Value": "Возобновить"
+ },
+ {
+  "Key": "LowPowerNotification_ExitImmediately",
+  "Value": "Выйти сейчас"
+ },
+ {
+  "Key": "MiDrop_TransferCancelled",
+  "Value": "Передача отменена"
+ },
+ {
+  "Key": "PadShare_TitleGraphicIntelNotReady",
+  "Value": "Ошибка драйвера графики Intel"
+ },
+ {
+  "Key": "MiDrop_RejectReceiveFailed",
+  "Value": "Не удалось отклонить получение. Повторите попытку"
+ },
+ {
+  "Key": "Func_AiXX",
+  "Value": "AIXX"
+ },
+ {
+  "Key": "MiDrop_WaitingForReceive",
+  "Value": "Ожидание принятия..."
+ },
+ {
+  "Key": "MiDrop_SendSuccessVideo",
+  "Value": "{0} видео успешно отправлено"
+ },
+ {
+  "Key": "CameraException_PermissionDenied",
+  "Value": "Перейдите в Настройки > Конфиденциальность и безопасность > Interconnect на \"{0}\" и предоставьте разрешение на камеру."
+ },
+ {
+  "Key": "PadCooperation_DesCheckDriverStatus",
+  "Value": "В Диспетчере устройств убедитесь, что драйвер Xiaomi Bus Enumerator работает правильно. Если он отключён, включите его снова. Если он отсутствует, переустановите Xiaomi Interconnect."
+ },
+ {
+  "Key": "Miracast_CheckDriverStatusContent",
+  "Value": "В Диспетчере устройств убедитесь, что виртуальные драйверы дисплея и звука работают правильно. Если они отключены, включите их снова. Если они отсутствуют, переустановите Xiaomi PC Manager."
+ },
+ {
+  "Key": "Handoff_StatusDownloading",
+  "Value": "Загрузка"
+ },
+ {
+  "Key": "MiDrop_DeviceInterconnect",
+  "Value": "Взаимодействие устройств"
+ },
+ {
+  "Key": "MiDrop_CancelSendingTitle",
+  "Value": "Отменить отправку"
+ },
+ {
+  "Key": "CameraException_LocalCameraDisabled",
+  "Value": "Камера недоступна. Нажмите «ОК», чтобы открыть Диспетчер устройств и убедиться, что камера включена."
+ },
+ {
+  "Key": "MiDrop_UnknownFileSource",
+  "Value": "Неизвестный источник файла"
+ },
+ {
+  "Key": "ControlCenter_OpenFailed",
+  "Value": "Не удалось открыть"
+ },
+ {
+  "Key": "DeviceDetail_TvCastExtendPositionTop",
+  "Value": "сверху"
+ },
+ {
+  "Key": "Earphone_Connected",
+  "Value": "Подключено"
+ },
+ {
+  "Key": "PadShare_DesOtherDeviceSwitch",
+  "Value": "Другое устройство перехватило совместное использование клавиатуры и мыши"
+ },
+ {
+  "Key": "Earphone_Unpair",
+  "Value": "Отменить привязку"
+ },
+ {
+  "Key": "VerifyCode_RetryHint",
+  "Value": "("
+ },
+ {
+  "Key": "ControlCenter_SubtitleTranscriptionOpenFailed",
+  "Value": "Не удалось открыть"
+ },
+ {
+  "Key": "NetCollab_DeviceBusy",
+  "Value": "Устройство занято"
+ },
+ {
+  "Key": "ClipboardSync_ConflictTip",
+  "Value": "Устройство занято. Повторите попытку позже."
+ },
+ {
+  "Key": "MiDrop_ConnectDeviceBusyTitle",
+  "Value": "Другое устройство занято"
+ },
+ {
+  "Key": "DeviceCenter_WifiBtDes",
+  "Value": "Включите их, чтобы обнаруживать устройства поблизости и использовать управление устройствами и совместную работу"
+ },
+ {
+  "Key": "MiracastMiDropConflict_Cancel",
+  "Value": "Отмена"
+ },
+ {
+  "Key": "Func_XiaoaiAppLegacy",
+  "Value": "Xiao Ai"
+ },
+ {
+  "Key": "PadShare_DesPortraitNotSupport",
+  "Value": "Портретный режим не поддерживается на этом устройстве"
+ },
+ {
+  "Key": "MiracastDriverUpdate_Confirm",
+  "Value": "Обновить драйвер"
+ },
+ {
+  "Key": "MiDrop_SendFailedRetry",
+  "Value": "Не удалось отправить. Повторите попытку позже"
+ },
+ {
+  "Key": "DistFile_BusinessCamera",
+  "Value": "Камера между устройствами"
+ },
+ {
+  "Key": "Telephony_SpeakerDeviceErrorContent",
+  "Value": "Динамик недоступен. Исправьте проблему и повторите попытку"
+ },
+ {
+  "Key": "NoiseSuppression_SetFailedTitle",
+  "Value": "Не удалось запустить"
+ },
+ {
+  "Key": "Miracast_VirtualDeviceError",
+  "Value": "Ошибка виртуального драйвера"
+ },
+ {
+  "Key": "Miracast_IntelGraphicsNotReady",
+  "Value": "Ошибка драйвера графики Intel"
+ },
+ {
+  "Key": "PadShare_TitleNormal",
+  "Value": "Совместное использование клавиатуры и мыши"
+ },
+ {
+  "Key": "Func_CastScreen",
+  "Value": "Трансляция"
+ },
+ {
+  "Key": "NfcShare_Accept",
+  "Value": "Принять"
+ },
+ {
+  "Key": "CameraException_MiJiaDeviceUpdate",
+  "Value": "Устройство обновляется. Повторите попытку после завершения обновления."
+ },
+ {
+  "Key": "PadShare_TitleGraphicAMDNotReady",
+  "Value": "Ошибка графического драйвера AMD"
+ },
+ {
+  "Key": "TrayMenu_Exit",
+  "Value": "Выход"
+ },
+ {
+  "Key": "LowPowerNotification_ActivatedTitle",
+  "Value": "На телефоне включён режим энергосбережения"
+ },
+ {
+  "Key": "PadCooperation_DesP2PNotAvailable",
+  "Value": "Другое устройство занято. Повторите попытку позже."
+ },
+ {
+  "Key": "Handoff_InstallingStatus",
+  "Value": "Установка"
+ },
+ {
+  "Key": "VerifyCode_Timeout",
+  "Value": "Срок действия кода подтверждения истёк. Перезапустите трансляцию экрана"
+ },
+ {
+  "Key": "MiDrop_DeviceTypeNotebook",
+  "Value": "Ноутбук"
+ },
+ {
+  "Key": "TouchpadGuide_Content",
+  "Value": "Настройте поведение тачпада при нажатии по своему усмотрению."
+ },
+ {
+  "Key": "Telephony_NetOfflineTitle",
+  "Value": "Передача вызова"
+ },
+ {
+  "Key": "MiDrop_DeviceBallSendBusy",
+  "Value": "Устройство занято"
+ },
+ {
+  "Key": "DeviceDetail_PadCastExtendPositionRightTop",
+  "Value": "справа вверху"
+ },
+ {
+  "Key": "LowBatteryNotification_Continue",
+  "Value": "Продолжить использование"
+ },
+ {
+  "Key": "PerformanceMode_DecepticonUnavailable",
+  "Value": "Текущий источник питания не поддерживает экстремальный режим"
+ },
+ {
+  "Key": "MiDrop_DeviceBallRejected",
+  "Value": "Отклонено другим устройством"
+ },
+ {
+  "Key": "MiDrop_DeviceBallSendFailed",
+  "Value": "Не удалось отправить"
+ },
+ {
+  "Key": "Miracast_DisconnectFailedTitle",
+  "Value": "Не удалось отключить трансляцию на ТВ"
+ },
+ {
+  "Key": "ClipboardSync_Cancel",
+  "Value": "Отмена"
+ },
+ {
+  "Key": "NfcShare_Failed",
+  "Value": "При передаче возникла проблема. Повторите попытку"
+ },
+ {
+  "Key": "Miracast_OpenDeviceManager",
+  "Value": "Открыть Диспетчер устройств"
+ },
+ {
+  "Key": "PadCooperation_TitleIntelGraphicsNotReady",
+  "Value": "Не удалось подключиться к планшету. Графика Intel отключена"
+ },
+ {
+  "Key": "ExitConfirm_Confirm",
+  "Value": "Выход"
+ },
+ {
+  "Key": "MiTrust_AuthingContent",
+  "Value": "Откройте «{0}» и разрешите этому компьютеру доступ к файлам телефона"
+ },
+ {
+  "Key": "Confirm",
+  "Value": "Подтвердить"
+ },
+ {
+  "Key": "CameraException_CheckBleAndWifi",
+  "Value": "Убедитесь, что Bluetooth и WLAN включены на обоих устройствах"
+ },
+ {
+  "Key": "MiDrop_ReceiveSuccessVideo",
+  "Value": "Успешно получено видео: {0}"
+ },
+ {
+  "Key": "PadCooperation_TitleCannotConnect",
+  "Value": "Не удалось подключиться к планшету"
+ },
+ {
+  "Key": "PadShare_DesTransferError",
+  "Value": "Ошибка передачи файла, повторите попытку"
+ },
+ {
+  "Key": "MiDrop_ReceiveSuccessImage",
+  "Value": "Успешно получено изображений: {0}"
+ },
+ {
+  "Key": "CameraException_LocalCameraInitErrorTitle",
+  "Value": "Камера недоступна"
+ },
+ {
+  "Key": "EyeProtection_ModeSelection",
+  "Value": "Режим защиты зрения"
+ },
+ {
+  "Key": "DriverBiosInstallPendingContent",
+  "Value": "Оптимизация драйверов завершена. Скоро начнётся установка драйвера BIOS."
+ },
+ {
+  "Key": "RunPinAppDeviceNotFound",
+  "Value": "Убедитесь, что на телефоне и компьютере включены Wi-Fi и Bluetooth и выполнен вход в один и тот же аккаунт Xiaomi."
+ },
+ {
+  "Key": "DeviceCenter_SearchHint",
+  "Value": "Поиск поддерживаемых устройств поблизости"
+ },
+ {
+  "Key": "VerifyCode_Connecting",
+  "Value": "Подключение..."
+ },
+ {
+  "Key": "Miracast_PhoneCallReject",
+  "Value": "Устройство отклонило запрос"
+ },
+ {
+  "Key": "DeviceCenter_MyDevices",
+  "Value": "Мои устройства"
+ },
+ {
+  "Key": "Func_EyeProtection",
+  "Value": "Защита глаз"
+ },
+ {
+  "Key": "Miracast_ChannelOccupied",
+  "Value": "Канал занят"
+ },
+ {
+  "Key": "PadCooperation_DesPadDropInitFailed",
+  "Value": "Не удаётся подключиться к компьютеру. Убедитесь, что на обоих устройствах включены Bluetooth и Wi-Fi и они находятся в зоне действия."
+ },
+ {
+  "Key": "Feedback_SuccessPrefix",
+  "Value": "Ваш отзыв о "
+ },
+ {
+  "Key": "MiDrop_ReceiveNotificationContent",
+  "Value": "От {0}"
+ },
+ {
+  "Key": "PadShare_TitleSuspend",
+  "Value": "Отключено"
+ },
+ {
+  "Key": "SmartShareDesktopMaxScreenWarning",
+  "Value": "Превышен лимит окон. Закройте открытые окна, затем попробуйте открыть новое приложение."
+ },
+ {
+  "Key": "MiDrop_Sending",
+  "Value": "Отправка"
+ },
+ {
+  "Key": "Miracast_MultiMonitorContent",
+  "Value": "Подключено другое устройство вывода. Отключите его перед трансляцией экрана и повторите попытку."
+ },
+ {
+  "Key": "MiracastMode_Window_Title",
+  "Value": "Режим окна"
+ },
+ {
+  "Key": "TrayMenu_OpenToolboxXiaomiNetworkModule",
+  "Value": "Открыть Инструменты — сетевой модуль Xiaomi"
+ },
+ {
+  "Key": "Telephony_DeviceBusyContent",
+  "Value": "Идёт вызов, повторите попытку позже"
+ },
+ {
+  "Key": "Firewall_RepairButton",
+  "Value": "Исправить"
+ },
+ {
+  "Key": "DeviceCenter_ServiceOff",
+  "Value": "Включить службу"
+ },
+ {
+  "Key": "PadShare_DesNormal",
+  "Value": "Повторите попытку позже"
+ },
+ {
+  "Key": "DeviceDetail_RingFind",
+  "Value": "Позвонить для поиска"
+ },
+ {
+  "Key": "DeviceDetail_RingStop",
+  "Value": "Остановить звонок"
+ },
+ {
+  "Key": "Miracast_AmdGraphicsNotReadyTitle",
+  "Value": "Не удаётся транслировать на ТВ. Графика AMD отключена"
+ },
+ {
+  "Key": "ClipboardSync_CancelReceive",
+  "Value": "Отмена"
+ },
+ {
+  "Key": "DeviceDetail_PadShare",
+  "Value": "Поделиться клавиатурой и мышью с планшетом"
+ },
+ {
+  "Key": "Firewall_RepairContent",
+  "Value": "Для корректной работы функций взаимодействия нужны правила брандмауэра"
+ },
+ {
+  "Key": "NfcShare_ArrivedTitle",
+  "Value": "{0} отправляет вам файлы ({1})"
+ },
+ {
+  "Key": "Func_SubtitleTranscriptionFull",
+  "Value": "Субтитр"
+ },
+ {
+  "Key": "DeviceCenter_Exit",
+  "Value": "Выход"
+ },
+ {
+  "Key": "MiDrop_DeviceFallback",
+  "Value": "Устройство"
+ },
+ {
+  "Key": "DistFile_ConflictContent",
+  "Value": "{0} использует {1}. Отключите его и повторите попытку."
+ },
+ {
+  "Key": "Telephony_NetOfflineContent",
+  "Value": "Сеть отключена, проверьте подключение"
+ },
+ {
+  "Key": "DeviceCenter_EcoModeTip",
+  "Value": "Включён режим энергосбережения взаимодействия. Обнаруживать и подключать можно только устройства в одной сети WLAN."
+ },
+ {
+  "Key": "Miracast_IntelGraphicsNotReadyTitle",
+  "Value": "Не удаётся транслировать на ТВ. Графика Intel отключена"
+ },
+ {
+  "Key": "SmartShareDesktopPermissionContentFormat",
+  "Value": "Перейдите в настройки «{0}» > Конфиденциальность и безопасность > Разрешения для взаимодействия и предоставьте доступ к экрану"
+ },
+ {
+  "Key": "DriverViewDetails",
+  "Value": "Подробнее"
+ },
+ {
+  "Key": "MiDrop_KeepReceiving",
+  "Value": "Продолжить приём"
+ },
+ {
+  "Key": "Func_ScreenTouch",
+  "Value": "Тачскрин"
+ },
+ {
+  "Key": "MiDrop_CancelReceive",
+  "Value": "Отменить приём"
+ },
+ {
+  "Key": "MiDrop_Reject",
+  "Value": "Отклонить"
+ },
+ {
+  "Key": "DeviceCenter_BluetoothOff",
+  "Value": "Bluetooth выключен"
+ },
+ {
+  "Key": "MiDrop_TransferFailedTitle",
+  "Value": "Ошибка передачи"
+ },
+ {
+  "Key": "DistFile_BusinessNetCollab",
+  "Value": "Общий доступ к сети"
+ },
+ {
+  "Key": "BatteryMode_Balance",
+  "Value": "Сбалансированный"
+ },
+ {
+  "Key": "NetCollab_Confirm",
+  "Value": "Подтвердить"
+ },
+ {
+  "Key": "Feedback_SuccessSuffix",
+  "Value": " успешно отправлен"
+ },
+ {
+  "Key": "PadShare_DesGraphicAMD",
+  "Value": "Проверьте состояние драйвера графики AMD в Диспетчере устройств"
+ },
+ {
+  "Key": "TrayMenu_ControlDevice",
+  "Value": "Управление устройством:"
+ },
+ {
+  "Key": "PowerRemoveNotification_BalanceContent",
+  "Value": "Для экстремального режима требуется питание от сети. Режим производительности переключён на «Сбалансированный»."
+ },
+ {
+  "Key": "FirstPowerSaveNotification_Content",
+  "Value": "После включения можно использовать только устройства в одной сети WLAN (устройства в разных сетях WLAN не обнаруживаются и не подключаются)."
+ },
+ {
+  "Key": "MiTrust_AuthFailTitle",
+  "Value": "Время авторизации телефона истекло или она отменена"
+ },
+ {
+  "Key": "DeviceDetail_EarphoneWearError",
+  "Value": "Наденьте оба наушника перед использованием"
+ },
+ {
+  "Key": "DeviceCenter_NoDeviceNewDes",
+  "Value": "Поблизости нет доступных устройств"
+ },
+ {
+  "Key": "MiTrust_VerifyPinTitle",
+  "Value": "Включите проверку личности между устройствами"
+ },
+ {
+  "Key": "MiTrust_AuthRejectContent",
+  "Value": "На устройстве \"{0}\" откройте Настройки > Конфиденциальность и безопасность > Разрешения для взаимодействия устройств, затем разрешите доступ к файлам"
+ },
+ {
+  "Key": "Miracast_NoDevice",
+  "Value": "Устройство не найдено"
+ },
+ {
+  "Key": "MiDrop_DeviceBallWaitingForReceive",
+  "Value": "Ожидание подтверждения"
+ },
+ {
+  "Key": "MiracastMode_Window_Description",
+  "Value": "Транслируйте отдельное окно на {0} и продолжайте работать на ПК"
+ },
+ {
+  "Key": "MiDrop_ReceivingNotificationTitle",
+  "Value": "Получение файлов: {0}"
+ },
+ {
+  "Key": "DistFile_BusinessMiDrop",
+  "Value": "Xiaomi Share"
+ },
+ {
+  "Key": "MiDrop_SelectFileFirst",
+  "Value": "Сначала выберите файлы для отправки"
+ },
+ {
+  "Key": "Miracast_WindowSelectClickToSync",
+  "Value": "Нажмите, чтобы синхронизировать этот экран"
+ },
+ {
+  "Key": "TrayMenu_OpenClient",
+  "Value": "Открыть PC Manager"
+ },
+ {
+  "Key": "Handoff_PauseDownload",
+  "Value": "Пауза"
+ },
+ {
+  "Key": "ExitConfirm_Message",
+  "Value": "После выхода функции взаимодействия устройств станут недоступны."
+ },
+ {
+  "Key": "BatteryNotOriginalNotification_Content",
+  "Value": "Обнаружена неоригинальная батарея. Скорость зарядки изменена для стабильной работы устройства."
+ },
+ {
+  "Key": "MiDrop_ReceiveSuccessMultiple",
+  "Value": "Файлы получены: {0}"
+ },
+ {
+  "Key": "DeviceDetail_TvCastExtendPositionLeft",
+  "Value": "слева"
+ },
+ {
+  "Key": "LowPowerNotification_LowTitle",
+  "Value": "Низкий заряд телефона"
+ },
+ {
+  "Key": "DeviceDetail_CollaborationFunctions",
+  "Value": "Взаимодействие устройств"
+ },
+ {
+  "Key": "DeviceCenter_InterconnectDisabledTip",
+  "Value": "Взаимодействие устройств выключено. Откройте Настройки, чтобы включить его."
+ },
+ {
+  "Key": "Earphone_ConnectFailed",
+  "Value": "Не удалось подключиться"
+ },
+ {
+  "Key": "MiDrop_DeviceBallReceiveWaiting",
+  "Value": "Ожидание"
+ },
+ {
+  "Key": "Earphone_Connecting",
+  "Value": "Подключение..."
+ },
+ {
+  "Key": "MiDrop_HelpNfcTitle",
+  "Value": "Приложите устройства задними панелями друг к другу для быстрого обмена"
+ },
+ {
+  "Key": "LowPowerNotification_LowContentWithHours",
+  "Value": "Заряд «{0}» ниже {1}%. Включите режим экономии энергии, чтобы продолжить использование ещё {2} ч {3} мин."
+ },
+ {
+  "Key": "PadCooperation_TitleCheckNetwork",
+  "Value": "Проверьте сеть"
+ },
+ {
+  "Key": "PadCooperation_DesOtherDeviceSwitch",
+  "Value": "Обнаружено другое устройство отображения. Отключите его перед использованием совместной работы и повторите попытку."
+ },
+ {
+  "Key": "RunPinAppNotSameAccountTitle",
+  "Value": "Телефоны с другим аккаунтом нельзя добавить на рабочий стол"
+ },
+ {
+  "Key": "PadCooperation_DesDefault",
+  "Value": "Неизвестная ошибка. Повторите попытку."
+ },
+ {
+  "Key": "DeviceDetail_EarphoneTransparency",
+  "Value": "Прозрачность"
+ },
+ {
+  "Key": "MiDrop_ReceiveFolderUnavailable",
+  "Value": "Папка для приёма недоступна. Задайте её снова"
+ },
+ {
+  "Key": "PadCooperation_DesIntelGraphicsNotReady",
+  "Value": "Включите графику Intel в Диспетчере устройств > Видеоадаптеры и повторите попытку."
+ },
+ {
+  "Key": "Miracast_AmdGraphicsNotReady",
+  "Value": "Ошибка графического драйвера AMD"
+ },
+ {
+  "Key": "Ns_MicSubtitle",
+  "Value": "Фильтруйте фоновый шум, чтобы выделить голос и сделать его чётче для собеседника"
+ },
+ {
+  "Key": "MiDrop_DeviceBallReceiveSuccess",
+  "Value": "Успешно получено"
+ },
+ {
+  "Key": "Telephony_SpeakerDeviceErrorTitle",
+  "Value": "Ошибка устройства"
+ },
+ {
+  "Key": "PadShare_DesLocalDriverRegFailed",
+  "Value": "Не удалось зарегистрировать локальный драйвер. Перезагрузите компьютер"
+ },
+ {
+  "Key": "Miracast_ChannelOccupiedContent",
+  "Value": "Откройте Настройки > Сеть и Интернет и отключите мобильную точку доступа, затем повторите попытку.\nПопробуйте выключить и снова включить мобильную точку доступа."
+ },
+ {
+  "Key": "MiDrop_ServiceDisconnected",
+  "Value": "Служба не подключена"
+ },
+ {
+  "Key": "Miracast_NeedModifySettingContent",
+  "Value": "Щёлкните правой кнопкой мыши по рабочему столу, откройте Панель управления NVIDIA, выберите «Управление параметрами 3D» и установите предпочтительный графический процессор «Автовыбор» или «Встроенная графика»."
+ },
+ {
+  "Key": "MiDrop_SearchingDevices",
+  "Value": "Поиск устройств поблизости"
+ },
+ {
+  "Key": "MiDrop_OpenFolder",
+  "Value": "Открыть папку"
+ },
+ {
+  "Key": "MiracastDriverUpdate_Title",
+  "Value": "Обновление драйверов"
+ },
+ {
+  "Key": "MiracastMode_Extend_Description",
+  "Value": "Используйте {0} как расширенный дисплей, чтобы увеличить рабочее пространство"
+ },
+ {
+  "Key": "PadShare_TitleTransferError",
+  "Value": "Ошибка передачи"
+ },
+ {
+  "Key": "Func_XiaomiNotebook",
+  "Value": "Mi Notes"
+ },
+ {
+  "Key": "IotWifiDisconnectMessage",
+  "Value": "Сетевой модуль отключён, подключите вручную"
+ },
+ {
+  "Key": "ControlCenter_Title",
+  "Value": "Центр управления"
+ },
+ {
+  "Key": "MiDrop_DeviceBallSendSuccess",
+  "Value": "Успешно отправлено"
+ },
+ {
+  "Key": "Ns_VoiceprintRequiredTip",
+  "Value": "Сначала запишите голосовой отпечаток"
+ },
+ {
+  "Key": "PowerSaveOpenedNotification_AcknowledgedCountdown",
+  "Value": "Понятно ({0} с)"
+ },
+ {
+  "Key": "MiDrop_ReceiveInterrupted",
+  "Value": "Приём прерван"
+ },
+ {
+  "Key": "Feedback_SuccessTitle",
+  "Value": "Отзыв отправлен"
+ },
+ {
+  "Key": "ClipboardSync_Hide",
+  "Value": "Скрыть"
+ },
+ {
+  "Key": "ClipboardSync_Open",
+  "Value": "Открыть"
+ },
+ {
+  "Key": "PadShare_DesConnectTimeOut",
+  "Value": "Не удаётся подключиться к планшету. Убедитесь, что Bluetooth и WLAN включены на компьютере и планшете, и что они находятся в зоне связи"
+ },
+ {
+  "Key": "CameraException_RemoteWifiApUsed",
+  "Value": "Отключите точку доступа на телефоне и повторите попытку"
+ },
+ {
+  "Key": "MiDrop_CancellingReceive",
+  "Value": "Отмена приёма..."
+ },
+ {
+  "Key": "MiDrop_Offline",
+  "Value": "Не в сети"
+ },
+ {
+  "Key": "MiDrop_Folder",
+  "Value": "Папка"
+ },
+ {
+  "Key": "MiDrop_MyDevicesGroup",
+  "Value": "Мои устройства"
+ },
+ {
+  "Key": "MiDrop_CannotFindDevice",
+  "Value": "Не удаётся найти устройство"
+ },
+ {
+  "Key": "MiTrust_AuthAISearchContent",
+  "Value": "Чтобы использовать Xiaomi HyperAI Search, откройте Глобальный поиск > Настройки поиска на \"{0}\" и предоставьте разрешение AI Search"
+ },
+ {
+  "Key": "MiracastMode_Clone_Description",
+  "Value": "Транслируйте экран ПК на {0} — идеально для презентаций и обмена"
+ },
+ {
+  "Key": "ClipboardGuideTitle",
+  "Value": "Буфер обмена между устройствами"
+ },
+ {
+  "Key": "ClipboardGuideGotIt",
+  "Value": "Понятно"
+ },
+ {
+  "Key": "Handoff_PreemtFailed",
+  "Value": "Устройство занято, повторите попытку позже"
+ },
+ {
+  "Key": "Func_Magnifier",
+  "Value": "Лупа"
+ },
+ {
+  "Key": "DeviceDetail_PadCastExtendPositionTop",
+  "Value": "сверху"
+ },
+ {
+  "Key": "MiDrop_DeviceBallSendWaiting",
+  "Value": "Ожидание"
+ },
+ {
+  "Key": "PadCooperation_TitleDefault",
+  "Value": "Запрос на совместную работу устройств"
+ },
+ {
+  "Key": "MiracastMode_Extend_Title",
+  "Value": "Режим расширения"
+ },
+ {
+  "Key": "Func_ScreenShot",
+  "Value": "Скриншот"
+ },
+ {
+  "Key": "MiDrop_HelpSendDescription",
+  "Value": "Выберите устройство при обмене файлами"
+ },
+ {
+  "Key": "PhoneDevice_OpenDesktop",
+  "Value": "Открыть рабочий стол телефона"
+ },
+ {
+  "Key": "NetCollab_CarAutoConnectSuccess",
+  "Value": "Автоматически подключено к точке доступа «{0}»"
+ },
+ {
+  "Key": "BatteryMode_Smart",
+  "Value": "Умный"
+ },
+ {
+  "Key": "Miracast_PhoneCallRejectContent",
+  "Value": "Устройство занято. Повторите попытку позже."
+ },
+ {
+  "Key": "Feedback_FailedTitle",
+  "Value": "Не удалось отправить отзыв"
+ },
+ {
+  "Key": "LowPowerNotification_LowContentUnderHour",
+  "Value": "Заряд “{0}” ниже {1}%. Включите режим энергосбережения, чтобы продолжить использовать его ещё {2} мин."
+ },
+ {
+  "Key": "MiDrop_WaitingToSendFiles",
+  "Value": "Ожидание отправки {0} файлов..."
+ },
+ {
+  "Key": "MiTrust_AuthFailContent",
+  "Value": "Повторите подключение и разрешите доступ на телефоне"
+ },
+ {
+  "Key": "MiDrop_FeatureDisabledHint",
+  "Value": "Включите Mi Share, чтобы находить устройства поблизости и отправлять файлы"
+ },
+ {
+  "Key": "MiDrop_HelpReceiveDescription",
+  "Value": "Вы можете быстро включить “Приём файлов от всех” в Центре управления"
+ },
+ {
+  "Key": "Func_MiDrop",
+  "Value": "Передача"
+ },
+ {
+  "Key": "DeviceDetail_TvCastExtendPositionRight",
+  "Value": "справа"
+ },
+ {
+  "Key": "MiDrop_ScanStopped",
+  "Value": "Сканирование остановлено"
+ },
+ {
+  "Key": "DeviceCenter_NotLoginTip",
+  "Value": "Войдите, чтобы найти больше устройств"
+ },
+ {
+  "Key": "MiDrop_Cancel",
+  "Value": "Отмена"
+ },
+ {
+  "Key": "MiDrop_ProductName",
+  "Value": "Mi Share"
+ },
+ {
+  "Key": "MiDrop_ReceiveNotificationTitle",
+  "Value": "Принять {0} файлов"
+ },
+ {
+  "Key": "DeviceCenter_SearchHintMiracast",
+  "Value": "Если устройство не найдено, убедитесь, что телевизор и этот ПК подключены к одной сети Wi-Fi"
+ },
+ {
+  "Key": "MiDrop_PeerCancelledReceive",
+  "Value": "Другое устройство отменило приём"
+ },
+ {
+  "Key": "PowerSaveOpenedNotification_Title",
+  "Value": "Включён энергосберегающий режим"
+ },
+ {
+  "Key": "Miracast_WindowSelectEmpty",
+  "Value": "Окна для трансляции не найдены. Откройте приложение, которое хотите транслировать, и повторите попытку."
+ },
+ {
+  "Key": "MiDrop_MiDropTitle",
+  "Value": "Mi Share"
+ },
+ {
+  "Key": "RunPinAppShortcutAlreadyExist",
+  "Value": "Приложение уже добавлено"
+ },
+ {
+  "Key": "Miracast_WindowSelectTitle",
+  "Value": "Выберите окно или приложение"
+ },
+ {
+  "Key": "PadDragDrop_CancelTransfer",
+  "Value": "Отменить передачу"
+ },
+ {
+  "Key": "Miracast_WindowSelectRetry",
+  "Value": "Откройте приложение, которое хотите транслировать, и повторите попытку"
+ },
+ {
+  "Key": "MiDrop_FileNameTooLong",
+  "Value": "Имя файла слишком длинное. Переименуйте файл и повторите попытку"
+ },
+ {
+  "Key": "Ns_VoiceprintUnavailableTip",
+  "Value": "Статус голосового отпечатка временно недоступен. Вы можете перейти к записи голосового отпечатка."
+ },
+ {
+  "Key": "DeviceDetail_PadCastExtendPositionBottom",
+  "Value": "снизу"
+ },
+ {
+  "Key": "MiDrop_HelpNfcDescription",
+  "Value": "Поднесите NFC-области на задней панели двух телефонов друг к другу, чтобы быстро поделиться"
+ },
+ {
+  "Key": "MiDrop_TransferringFilesVideo",
+  "Value": "Передача {0} видео..."
+ },
+ {
+  "Key": "MiDrop_OpenFileError",
+  "Value": "Не удалось открыть файл. Убедитесь, что он не используется"
+ },
+ {
+  "Key": "MiDrop_TransferringFilesImage",
+  "Value": "Передача {0} изображений..."
+ },
+ {
+  "Key": "Func_XiaoaiApp",
+  "Value": "Xiao Ai"
+ },
+ {
+  "Key": "DriverRestartContent",
+  "Value": "Обновление драйвера завершено. Перезапустите компьютер, чтобы применить изменения."
+ },
+ {
+  "Key": "Feedback_FailedPrefix",
+  "Value": "Ваш отзыв о "
+ },
+ {
+  "Key": "MiDrop_OtherBusinessBusy",
+  "Value": "Другая функция взаимодействия уже используется. Завершите её и повторите попытку"
+ },
+ {
+  "Key": "NetCollab_AdviseSwitchTitle",
+  "Value": "Переключиться в режим точки доступа"
+ },
+ {
+  "Key": "PadCooperation_TitleNeedModifySetting",
+  "Value": "Не удается подключиться к планшету. Измените графические настройки и повторите попытку"
+ },
+ {
+  "Key": "MiDrop_RejectingReceiveRequest",
+  "Value": "Отклонение запроса на прием"
+ },
+ {
+  "Key": "Miracast_ConnectFailedTitle",
+  "Value": "Не удается транслировать на ТВ"
+ },
+ {
+  "Key": "RunPinAppDeviceNotFoundTitle",
+  "Value": "Не удалось подключиться к телефону"
+ },
+ {
+  "Key": "MiDrop_SelectingFiles",
+  "Value": "Выбор файлов..."
+ },
+ {
+  "Key": "PerformanceMode_SwitchFailed",
+  "Value": "Переключение не удалось. Повторите попытку."
+ },
+ {
+  "Key": "DeviceCenter_CancelPinned",
+  "Value": "Удалить из избранного"
+ },
+ {
+  "Key": "NetCollab_AutoConnectCarContent",
+  "Value": "Когда этот ПК офлайн и включена точка доступа автомобиля, автоматически подключаться к точке доступа автомобиля, в которой выполнен вход в ту же учетную запись."
+ },
+ {
+  "Key": "PowerRemoveNotification_IntelligentContent",
+  "Value": "Для экстремального режима требуется питание от сети. Режим производительности переключен на «Интеллектуальный»."
+ },
+ {
+  "Key": "Handoff_TransferTitle",
+  "Value": "Передача приложения"
+ },
+ {
+  "Key": "MiDrop_HelpReceiveTitle",
+  "Value": "Включите Mi Share для приема файлов"
+ },
+ {
+  "Key": "MiDrop_IPhone",
+  "Value": "iPhone"
+ },
+ {
+  "Key": "MiDrop_ReceiveNotificationTitleVideo",
+  "Value": "Принять {0} видео"
+ },
+ {
+  "Key": "MiDrop_ConnectionTimeout",
+  "Value": "Время ожидания подключения истекло. Повторите попытку"
+ },
+ {
+  "Key": "Handoff_InstallContentFail",
+  "Value": "Чтобы использовать продолжение работы с приложением, скачайте «{0}» на этот ПК. Скачать сейчас?"
+ },
+ {
+  "Key": "BatteryNotOriginalNotification_Title",
+  "Value": "Обнаружена неоригинальная батарея"
+ },
+ {
+  "Key": "MiDrop_ReceiveNotificationTitleImage",
+  "Value": "Принять {0} изображений"
+ },
+ {
+  "Key": "MiDrop_AddFile",
+  "Value": "Добавить файл"
+ },
+ {
+  "Key": "EyeProtection_SmartMode",
+  "Value": "Настройте интенсивность защиты зрения для каждого сценария"
+ },
+ {
+  "Key": "MiDrop_FileCount",
+  "Value": "Файлов: {0}"
+ },
+ {
+  "Key": "DeviceDetail_EarphoneAutoConnectDescription",
+  "Value": "Автоматически подключать этот ПК или устройства с той же учетной записью, где включена эта функция"
+ },
+ {
+  "Key": "DeviceCenter_PowerSaveTip",
+  "Value": "Включен режим энергосбережения. Обнаруживать и подключать можно только устройства в той же сети WLAN."
+ },
+ {
+  "Key": "MiDrop_ReceiveDiskFull",
+  "Value": "Недостаточно места для хранения. Прием остановлен"
+ },
+ {
+  "Key": "CameraException_RemoteCameraClose",
+  "Value": "Перейдите в Настройки телефона > Межсоединение и включите переключатель камеры между устройствами."
+ },
+ {
+  "Key": "ClipboardSync_PadBrowsing",
+  "Value": "Планшет просматривает"
+ },
+ {
+  "Key": "Feedback_FailedSuffix",
+  "Value": " не удалось отправить. Повторите попытку"
+ },
+ {
+  "Key": "MiDrop_MultipleParentDirectoriesNotSupported",
+  "Value": "Выберите файлы из одной папки"
+ },
+ {
+  "Key": "MiracastMode_Clone_Title",
+  "Value": "Режим зеркалирования"
+ },
+ {
+  "Key": "MiDrop_ReceivingFiles",
+  "Value": "Прием..."
+ },
+ {
+  "Key": "MiDrop_HelpBack",
+  "Value": "Назад"
+ },
+ {
+  "Key": "Earphone_SameAccountDevice",
+  "Value": "Устройство с той же учетной записью"
+ },
+ {
+  "Key": "MiDrop_ServiceDisconnectedHint",
+  "Value": "Запустите необходимые службы для использования этой функции"
+ },
+ {
+  "Key": "Func_Notebook",
+  "Value": "Ноутбук"
+ },
+ {
+  "Key": "DistFile_ConflictTitle",
+  "Value": "Устройство занято"
+ },
+ {
+  "Key": "RunPinAppNotSameAccount",
+  "Value": "Убедитесь, что телефон и компьютер используют один аккаунт Xiaomi"
+ },
+ {
+  "Key": "Settings",
+  "Value": "Настройки"
+ },
+ {
+  "Key": "Earphone_Connect",
+  "Value": "Подключить"
+ },
+ {
+  "Key": "MiDrop_Mac",
+  "Value": "Mac"
+ },
+ {
+  "Key": "MiDrop_View",
+  "Value": "Просмотр"
+ },
+ {
+  "Key": "MiDrop_IPad",
+  "Value": "iPad"
+ },
+ {
+  "Key": "MiDrop_Help",
+  "Value": "Справка"
+ },
+ {
+  "Key": "MiTrust_AuthFailPinTitle",
+  "Value": "Ошибка проверки подлинности"
+ },
+ {
+  "Key": "Account_NotLoggedIn",
+  "Value": "Вход не выполнен"
+ },
+ {
+  "Key": "DeviceCenter_WiFiOffDes",
+  "Value": "Включите Wi-Fi для подключения устройств поблизости"
+ },
+ {
+  "Key": "MiDrop_DeviceBallReceiveCanceled",
+  "Value": "Отменить приём"
+ },
+ {
+  "Key": "ClipboardSync_PasteFrom",
+  "Value": "Вставить из {0}"
+ },
+ {
+  "Key": "PadShare_DesCheckDriver",
+  "Value": "Проверьте состояние драйверов в Диспетчере устройств"
+ },
+ {
+  "Key": "Miracast_WindowSelectNoWindow",
+  "Value": "Нет Windows"
+ },
+ {
+  "Key": "ClipboardError_FileNotExistTitle",
+  "Value": "Исходный файл удален"
+ },
+ {
+  "Key": "MiDrop_TransferAborted",
+  "Value": "Передача прервана"
+ },
+ {
+  "Key": "PadCooperation_DesPortraitNotSupport",
+  "Value": "Портретный режим отображения компьютера не поддерживается для совместной работы с планшетом."
+ },
+ {
+  "Key": "CameraException_LocalCameraDisabledTitle",
+  "Value": "Проверьте состояние камеры"
+ },
+ {
+  "Key": "EyeProtection_HdrEnabledTip",
+  "Value": "Настройки защиты зрения недоступны при включенном HDR. Отключите HDR в разделе Параметры Windows > Система > Дисплей."
+ },
+ {
+  "Key": "DeviceDetail_TvCastExtendPositionRightBottom",
+  "Value": "внизу справа"
+ },
+ {
+  "Key": "Func_TaskManager",
+  "Value": "Диспетчер"
+ },
+ {
+  "Key": "FuncDisabled_Tip",
+  "Value": "Совет"
+ },
+ {
+  "Key": "MiDrop_DropFilesToSend",
+  "Value": "Перетащите файлы сюда для отправки"
+ },
+ {
+  "Key": "DeviceDetail_Ringing",
+  "Value": "Звонок"
+ },
+ {
+  "Key": "MiDrop_Ready",
+  "Value": "Готово"
+ },
+ {
+  "Key": "NetCollab_ConnectContent",
+  "Value": "Доступна точка доступа устройства. Подключиться?"
+ },
+ {
+  "Key": "SmartShareDesktopUnsupported",
+  "Value": "Устройство не поддерживается"
+ },
+ {
+  "Key": "MiDrop_MyDevices",
+  "Value": "Мои устройства"
+ },
+ {
+  "Key": "MiDrop_AllFiles",
+  "Value": "Все файлы (*.*)|*.*"
+ },
+ {
+  "Key": "MiDrop_Close",
+  "Value": "Закрыть"
+ },
+ {
+  "Key": "SmartShareDesktopClosedContent",
+  "Value": "Перейдите на телефоне в Настройки > Взаимодействие устройств и включите «Совместный рабочий стол»"
+ },
+ {
+  "Key": "TrayMenu_RemoteControlConnected",
+  "Value": "Удалённое управление - подключено"
+ },
+ {
+  "Key": "CameraException_Content",
+  "Value": "Повторите попытку позже"
+ },
+ {
+  "Key": "MiDrop_ReceiveSuccessContent",
+  "Value": "От “{0}”"
+ },
+ {
+  "Key": "CameraException_Confirm",
+  "Value": "ОК"
+ },
+ {
+  "Key": "LowBatteryNotification_EnableSmartMode",
+  "Value": "Включить умный режим"
+ },
+ {
+  "Key": "VerifyCode_InputHint",
+  "Value": "Введите код подтверждения"
+ },
+ {
+  "Key": "SmartShareDesktopConflict",
+  "Value": "Устройство занято, повторите попытку позже"
+ },
+ {
+  "Key": "MiDrop_FeatureDisabled",
+  "Value": "Mi Share выключен"
+ },
+ {
+  "Key": "MiTrust_AuthGuideContent",
+  "Value": "На устройстве \"{0}\" откройте Настройки > Конфиденциальность и безопасность > Разрешения для взаимодействия устройств, затем разрешите доступ к файлам"
+ },
+ {
+  "Key": "DriverIgnore",
+  "Value": "Игнорировать"
+ },
+ {
+  "Key": "TouchpadGuide_Ignore",
+  "Value": "Игнорировать"
+ },
+ {
+  "Key": "DeviceDetail_TvCastExtendPositionLeftBottom",
+  "Value": "слева внизу"
+ },
+ {
+  "Key": "PadCooperation_DesVersionNotSupported",
+  "Value": "Текущая версия системы планшета не поддерживает эту функцию. Обновите систему до MIUI 14 или новее и повторите попытку."
+ },
+ {
+  "Key": "MiTrust_AuthTipPinContent",
+  "Value": "Для безопасности файлов установите пароль блокировки экрана на телефоне, а также PIN-код или отпечаток пальца на компьютере"
+ },
+ {
+  "Key": "DeviceCenter_Disconnected",
+  "Value": "Отключено"
+ },
+ {
+  "Key": "Miracast_IntelGraphicsNotReadyContent",
+  "Value": "Включите графику Intel в Диспетчере устройств > Видеоадаптеры и повторите попытку."
+ },
+ {
+  "Key": "MiTrust_AuthFailPinContent",
+  "Value": "Повторите подключение и введите правильный пароль блокировки экрана по запросу"
+ },
+ {
+  "Key": "MiDrop_DeviceBallCanceled",
+  "Value": "Отменено"
+ },
+ {
+  "Key": "SmartShareDesktopPhoneAppUninstalled",
+  "Value": "Приложение удалено"
+ },
+ {
+  "Key": "MiDrop_FileNotExist",
+  "Value": "Файл не существует, выберите его снова"
+ },
+ {
+  "Key": "TouchpadGuide_Settings",
+  "Value": "Настройки"
+ },
+ {
+  "Key": "MiDrop_GoToSettings",
+  "Value": "Настройки"
+ },
+ {
+  "Key": "MiDrop_BluetoothWifiOff",
+  "Value": "Bluetooth или Wi-Fi выключен"
+ },
+ {
+  "Key": "Ns_VoiceprintRecordAction",
+  "Value": "Начать запись"
+ },
+ {
+  "Key": "MiTrust_AuthGuideTitle",
+  "Value": "Включите на телефоне разрешения для взаимодействия устройств"
+ },
+ {
+  "Key": "MiDrop_DeviceBallReceiveBusy",
+  "Value": "Устройство занято"
+ },
+ {
+  "Key": "TrayMenu_RemoteControlModuleOffline",
+  "Value": "Удалённое управление - модуль недоступен"
+ },
+ {
+  "Key": "MiDrop_OtherBusinessBusyTitle",
+  "Value": "Устройство занято"
+ },
+ {
+  "Key": "Handoff_InstallTitleYyb",
+  "Value": "Скачайте движок приложений для более удобной передачи"
+ },
+ {
+  "Key": "PadDragDrop_Transferred",
+  "Value": "Передано"
+ },
+ {
+  "Key": "TrayMenu_RemoteControlOff",
+  "Value": "Удалённое управление - выкл."
+ },
+ {
+  "Key": "BatteryMode_Silence",
+  "Value": "Тихий"
+ },
+ {
+  "Key": "MiDrop_SendFailed",
+  "Value": "Не удалось отправить"
+ },
+ {
+  "Key": "DeviceCenter_Title",
+  "Value": "Центр устройств"
+ },
+ {
+  "Key": "Earphone_Retry",
+  "Value": "Повторить"
+ },
+ {
+  "Key": "CameraInfo_Content4",
+  "Value": "4. При первом использовании требуется подтверждение на телефоне."
+ },
+ {
+  "Key": "CameraInfo_Content1",
+  "Value": "1. Совместная работа с камерой позволяет использовать камеру телефона как внешнюю веб-камеру для ПК."
+ },
+ {
+  "Key": "CameraInfo_Content2",
+  "Value": "2. Поддерживает видеозвонки, прямые трансляции и другое."
+ },
+ {
+  "Key": "CameraInfo_Content3",
+  "Value": "3. Требуется, чтобы телефон и ПК были в одной сети Wi-Fi или подключены по Bluetooth."
+ },
+ {
+  "Key": "Miracast_NeedModifySetting",
+  "Value": "Ошибка настроек графики"
+ },
+ {
+  "Key": "Telephony_MicDeviceErrorTitle",
+  "Value": "Ошибка устройства"
+ },
+ {
+  "Key": "Func_NoiseReduction",
+  "Value": "Шум"
+ },
+ {
+  "Key": "MiDrop_WindowTitle",
+  "Value": "Mi Share · Отправка"
+ },
+ {
+  "Key": "MiracastMode_Title",
+  "Value": "Выберите режим проекции"
+ },
+ {
+  "Key": "SmartShareDesktopClosedButton",
+  "Value": "Понятно"
+ },
+ {
+  "Key": "MiDrop_EnableNow",
+  "Value": "Включить сейчас"
+ },
+ {
+  "Key": "Earphone_HoldChargingBox",
+  "Value": "Нажмите кнопку зарядного кейса"
+ },
+ {
+  "Key": "MiDrop_DeviceBallReceivePeerCanceled",
+  "Value": "Отменено на другом устройстве"
+ },
+ {
+  "Key": "PadCooperation_TitleTimeout",
+  "Value": "Время ожидания подключения истекло"
+ },
+ {
+  "Key": "Miracast_ConnectFailedContent",
+  "Value": "Не удалось подключиться. Проверьте сеть и повторите попытку."
+ },
+ {
+  "Key": "Func_Clipboard",
+  "Value": "Буфер"
+ },
+ {
+  "Key": "PhoneDevice_UsingDesktop",
+  "Value": "Используется рабочий стол телефона"
+ },
+ {
+  "Key": "PadShare_DesEmptyFileList",
+  "Value": "Нет файлов для передачи"
+ },
+ {
+  "Key": "DeviceCenter_WiFiOff",
+  "Value": "Wi-Fi выключен"
+ },
+ {
+  "Key": "NoiseSuppression_SetFailedContent",
+  "Value": "Включите массив микрофонов и повторите попытку"
+ },
+ {
+  "Key": "Earphone_Setting",
+  "Value": "Настройки"
+ },
+ {
+  "Key": "Telephony_CallTransferContent",
+  "Value": "Звонок отвечен на другом устройстве"
+ },
+ {
+  "Key": "PowerSaveOpenedNotification_DoNotRemind",
+  "Value": "Не напоминать"
+ },
+ {
+  "Key": "BatteryPerformanceMode",
+  "Value": "Режим производительности батареи"
+ },
+ {
+  "Key": "MiDrop_PreparingFilesImage",
+  "Value": "Подготовка {0} изображений..."
+ },
+ {
+  "Key": "PadShare_TitleTimeOut",
+  "Value": "Тайм-аут подключения"
+ },
+ {
+  "Key": "DeviceDetail_TvExtendCastOpened",
+  "Value": "Расширение экрана на ТВ"
+ },
+ {
+  "Key": "MiDrop_PreparingFilesVideo",
+  "Value": "Подготовка {0} видео..."
+ },
+ {
+  "Key": "Telephony_CallTransferTitle",
+  "Value": "Передача вызова"
+ },
+ {
+  "Key": "MiDrop_ReceivingFilesCountLivePhoto",
+  "Value": "Получение {0} живых фото..."
+ },
+ {
+  "Key": "DriverOptimizeCompletedTitle",
+  "Value": "Оптимизация драйверов завершена"
+ },
+ {
+  "Key": "MiDrop_SendFailedNoDevice",
+  "Value": "Ошибка отправки: целевое устройство не выбрано"
+ },
+ {
+  "Key": "DeviceCenter_Connecting",
+  "Value": "Подключение..."
+ },
+ {
+  "Key": "MiTrust_GoVerify",
+  "Value": "Проверить"
+ },
+ {
+  "Key": "ClipboardSync_PhoneBrowsing",
+  "Value": "Телефон просматривает"
+ },
+ {
+  "Key": "Ns_MicTitle",
+  "Value": "Шумоподавление микрофона"
+ },
+ {
+  "Key": "TrayMenu_OpenToolboxRemoteControl",
+  "Value": "Открыть Инструменты - Удалённое управление"
+ },
+ {
+  "Key": "NfcShare_ReceivingTitle",
+  "Value": "Получение файла от {0}"
+ },
+ {
+  "Key": "Miracast_DisconnectFailedContent",
+  "Value": "Не удалось отключиться. Повторите попытку."
+ },
+ {
+  "Key": "Miracast_CheckDriverStatus",
+  "Value": "Ошибка виртуального драйвера"
+ },
+ {
+  "Key": "MiDrop_TerminateReceiving",
+  "Value": "Остановить приём"
+ },
+ {
+  "Key": "Miracast_WindowSelectLoading",
+  "Value": "Получение окон для трансляции..."
+ },
+ {
+  "Key": "VerifyCode_Title",
+  "Value": "Код трансляции экрана"
+ },
+ {
+  "Key": "MiDrop_DeviceBallReceiveFailed",
+  "Value": "Ошибка приёма"
+ },
+ {
+  "Key": "PadShare_TitleGraphicSetting",
+  "Value": "Измените настройки графики и повторите попытку"
+ },
+ {
+  "Key": "DeviceDetail_PadCastExtendPositionLeftTop",
+  "Value": "сверху слева"
+ },
+ {
+  "Key": "MiracastMiDropConflict_Message",
+  "Value": "Для трансляции экрана нужно остановить текущую передачу Xiaomi Share. Продолжить?"
+ },
+ {
+  "Key": "ClipboardSync_UnknownDevice",
+  "Value": "другое устройство"
+ },
+ {
+  "Key": "CameraException_Title",
+  "Value": "Не удалось подключиться"
+ },
+ {
+  "Key": "CameraException_LocalCameraInitError",
+  "Value": "Проверьте, не используется ли камера другим приложением"
+ },
+ {
+  "Key": "DeviceCenter_NoWifiBluetooth",
+  "Value": "Bluetooth или Wi-Fi выключен"
+ },
+ {
+  "Key": "SmartShareDesktopPermissionTitle",
+  "Value": "Перейдите в «Подключённые устройства» и включите разрешения"
+ },
+ {
+  "Key": "BatteryMode_PowerSave",
+  "Value": "Энергосбережение"
+ },
+ {
+  "Key": "PadCooperation_DesAmdGraphicsNotReady",
+  "Value": "Включите графику AMD в Диспетчере устройств > Видеоадаптеры и повторите попытку."
+ },
+ {
+  "Key": "CameraException_GotIt",
+  "Value": "Понятно"
+ },
+ {
+  "Key": "DriverBiosPendingTitle",
+  "Value": "Драйвер BIOS скоро будет установлен"
+ },
+ {
+  "Key": "DeviceDetail_TvCastExtendPositionRightTop",
+  "Value": "справа вверху"
+ },
+ {
+  "Key": "PadShare_DriverStatusTip",
+  "Value": "Устройство занято"
+ },
+ {
+  "Key": "PadShare_TitleCheckNetwork",
+  "Value": "Проверьте подключение к сети"
+ },
+ {
+  "Key": "MiDrop_PreparingFiles",
+  "Value": "Подготовка {0} файлов..."
+ },
+ {
+  "Key": "MiracastDriverUpdate_Cancel",
+  "Value": "Отменить обновление"
+ },
+ {
+  "Key": "LowBatteryNotification_Content",
+  "Value": "Режим Decepticon расходует больше энергии. Рекомендуем переключиться на режим Smart."
+ },
+ {
+  "Key": "PadCooperation_DesAlreadyConnected",
+  "Value": "Подключено другое устройство отображения. Отключите его и повторите попытку."
+ },
+ {
+  "Key": "Func_PcCleaner",
+  "Value": "Очистка"
+ },
+ {
+  "Key": "Func_SmartShareDesktop",
+  "Value": "Smart Share"
+ },
+ {
+  "Key": "PadShare_DesDragFolder",
+  "Value": "Перетаскивание папок не поддерживается"
+ },
+ {
+  "Key": "DeviceDetail_CastingFunctions",
+  "Value": "Взаимодействие устройств"
+ },
+ {
+  "Key": "DistFile_BusinessOther",
+  "Value": "Другие функции взаимодействия устройств"
+ },
+ {
+  "Key": "AudioShare_Title",
+  "Value": "Продолжить воспроизведение музыки с телефона"
+ },
+ {
+  "Key": "DeviceCenter_CannotFindDevice",
+  "Value": "Не удаётся найти устройство?"
+ },
+ {
+  "Key": "ClipboardSync_CopiedToClipboard",
+  "Value": "Скопировано в буфер обмена"
+ },
+ {
+  "Key": "ControlCenter_DisconnectFailed",
+  "Value": "Не удалось отключиться"
+ },
+ {
+  "Key": "MiTrust_AuthRiskTitle",
+  "Value": "Повторно включите проверку подлинности между устройствами"
+ },
+ {
+  "Key": "DeviceDetail_CarAutoConnect",
+  "Value": "Автоматически подключаться к автомобилю"
+ },
+ {
+  "Key": "ClipboardError_FileNotExistContent",
+  "Value": "Попробуйте скопировать исходный файл снова"
+ },
+ {
+  "Key": "MiDrop_CalculatingSize",
+  "Value": "Вычисление..."
+ },
+ {
+  "Key": "Func_XiaoaiAppSuper",
+  "Value": "Супер Сяо Ай"
+ },
+ {
+  "Key": "IotModuleError101Message",
+  "Value": "Сбой сетевого модуля Xiaomi. Удалите этот ноутбук в приложении Mijia и добавьте его снова."
+ },
+ {
+  "Key": "Miracast_WindowSelectRefresh",
+  "Value": "Обновить"
+ },
+ {
+  "Key": "MiDrop_ReceivingNotificationTitleVideo",
+  "Value": "Получение {0} видео"
+ },
+ {
+  "Key": "MiDrop_FileChanged",
+  "Value": "Файл изменился. Отправьте его снова"
+ },
+ {
+  "Key": "CameraException_MiJiaDeviceSleep",
+  "Value": "Камера в спящем режиме. Разбудите ее перед использованием."
+ },
+ {
+  "Key": "MiDrop_DeviceBallReceiveFailedStatus",
+  "Value": "Ошибка передачи"
+ },
+ {
+  "Key": "Func_PersonalKnowledgeBase",
+  "Value": "Знания"
+ },
+ {
+  "Key": "MiDrop_DeviceBallSending",
+  "Value": "Отправка"
+ },
+ {
+  "Key": "DeviceCenter_GoLogin",
+  "Value": "Войти"
+ },
+ {
+  "Key": "MiDrop_ReceivingNotificationTitleImage",
+  "Value": "Получение {0} изображений"
+ },
+ {
+  "Key": "PadShare_DesRemoteDriverRegFailed",
+  "Value": "Не удалось зарегистрировать драйвер планшета, перезагрузите планшет"
+ },
+ {
+  "Key": "MiDrop_ReceivingNotificationTitleLivePhoto",
+  "Value": "Получение {0} живых фото"
+ },
+ {
+  "Key": "DeviceCenter_ServiceOffDes",
+  "Value": "Включите связанные службы, чтобы все функции работали правильно"
+ },
+ {
+  "Key": "DeviceDetail_PadCastExtendPositionRightBottom",
+  "Value": "внизу справа"
+ },
+ {
+  "Key": "TrayMenu_RemoteControlNormal",
+  "Value": "Удаленное управление - Обычный"
+ },
+ {
+  "Key": "MiDrop_FileDescriptionWithSize",
+  "Value": "{0}, {1}"
+ },
+ {
+  "Key": "MiDrop_CancelTransferQuestion",
+  "Value": "Вы уверены, что хотите остановить передачу этого файла?"
+ },
+ {
+  "Key": "MiDrop_ReceiveRequestRejected",
+  "Value": "Запрос на прием отклонен"
+ },
+ {
+  "Key": "MiDrop_Receiving",
+  "Value": "Приём"
+ },
+ {
+  "Key": "Earphone_Via",
+  "Value": "Через"
+ },
+ {
+  "Key": "Miracast_VirtualDeviceErrorTitle",
+  "Value": "Не удалось вывести на ТВ. Ошибка драйвера"
+ },
+ {
+  "Key": "DeviceDetail_TvCastExtendPositionBottom",
+  "Value": "снизу"
+ },
+ {
+  "Key": "MiDrop_SendSuccessMultiple",
+  "Value": "{0} файлов успешно отправлено"
+ },
+ {
+  "Key": "MiracastMiDropConflict_Confirm",
+  "Value": "Остановить передачу и трансляцию"
+ },
+ {
+  "Key": "MiDrop_PreparingReceive",
+  "Value": "Подготовка к приёму..."
+ },
+ {
+  "Key": "PadCooperation_TitleTransferFailed",
+  "Value": "Ошибка передачи"
+ },
+ {
+  "Key": "PadCooperation_DesNeedModifySetting",
+  "Value": "Щёлкните правой кнопкой мыши по рабочему столу, откройте Панель управления NVIDIA, выберите «Управление параметрами 3D» и установите предпочтительный графический процессор «Автовыбор» или «Встроенная графика»."
+ },
+ {
+  "Key": "DriverOptimizeCompletedContent",
+  "Value": "Драйверы оптимизированы: {0} успешно, {1} с ошибкой. Регулярно проверяйте, чтобы оборудование работало нормально."
+ },
+ {
+  "Key": "Telephony_DeviceBusyTitle",
+  "Value": "Ошибка устройства"
+ },
+ {
+  "Key": "IotModuleError102Message",
+  "Value": "Произошла ошибка. Проверьте сетевой модуль Xiaomi или добавьте его в Mijia снова."
+ },
+ {
+  "Key": "MiDrop_DeviceBallReceiving",
+  "Value": "Приём"
+ },
+ {
+  "Key": "CameraException_PreemptFailed",
+  "Value": "Используется другая функция взаимодействия. Сначала отключите ее и повторите попытку."
+ },
+ {
+  "Key": "SmartShareDesktopApUsed",
+  "Value": "Точка доступа устройства включена. Отключите её и повторите попытку."
+ },
+ {
+  "Key": "MiDrop_ReceiveRequestFailed",
+  "Value": "Не удалось принять запрос. Попробуйте снова"
+ },
+ {
+  "Key": "AudioShare_Content",
+  "Value": "От {0}"
+ },
+ {
+  "Key": "ControlCenter_XiaoaiDownloadTitle",
+  "Value": "Xiao Ai"
+ },
+ {
+  "Key": "MiDrop_PeerDiskFull",
+  "Value": "На другом устройстве закончилась память. Отправка остановлена"
+ },
+ {
+  "Key": "PadShare_DesRemoteControlAlreadyConnect",
+  "Value": "Удаленное управление подключено, сначала отключите его"
+ },
+ {
+  "Key": "PowerSaveOpenedNotification_Content",
+  "Value": "Обнаружить и подключить можно только устройства, подключенные к той же сети WLAN."
+ },
+ {
+  "Key": "DeviceDetail_TvExtendCast",
+  "Value": "Расширить экран на ТВ"
+ },
+ {
+  "Key": "DeviceCenter_CommonDevices",
+  "Value": "Часто используемые устройства"
+ },
+ {
+  "Key": "Miracast_MultiMonitor",
+  "Value": "Несколько дисплеев"
+ },
+ {
+  "Key": "SmartShareDesktopClosed",
+  "Value": "На телефоне не включён «Совместный рабочий стол»"
+ },
+ {
+  "Key": "MiTrust_AuthTipPinTitle",
+  "Value": "Доступ к файлам между устройствами"
+ },
+ {
+  "Key": "DeviceDetail_PadCastExtendPositionLeftBottom",
+  "Value": "слева внизу"
+ },
+ {
+  "Key": "PadShare_TitlePadVersion",
+  "Value": "Версия планшета не поддерживается"
+ },
+ {
+  "Key": "DeviceDetail_EarphoneAutoConnect",
+  "Value": "Автоподключение"
+ },
+ {
+  "Key": "DeviceDetail_TvCloneCast",
+  "Value": "Транслировать экран на ТВ"
+ },
+ {
+  "Key": "MiDrop_Connecting",
+  "Value": "Подключение..."
+ },
+ {
+  "Key": "MiDrop_DevicesFound",
+  "Value": "Найдено {0} устройств"
+ },
+ {
+  "Key": "MiDrop_FileCountWithSize",
+  "Value": "{0} файлов, {1}"
+ },
+ {
+  "Key": "CameraException_DisconnectedTitle",
+  "Value": "Подключение к камере разорвано"
+ },
+ {
+  "Key": "MiDrop_NetworkError",
+  "Value": "Ошибка сети. Убедитесь, что WLAN и Bluetooth включены, затем повторите попытку"
+ },
+ {
+  "Key": "PadCooperation_DesSuspendInWork",
+  "Value": "Убедитесь, что на обоих устройствах включены Bluetooth и Wi-Fi и они находятся в зоне действия."
+ },
+ {
+  "Key": "PadShare_TitleCannotConnect",
+  "Value": "Не удалось подключиться к планшету"
+ },
+ {
+  "Key": "DeviceCenter_NoDevice",
+  "Value": "Центр устройств"
+ },
+ {
+  "Key": "MiDrop_WaitingToSendFilesImage",
+  "Value": "Ожидание отправки {0} изображений..."
+ },
+ {
+  "Key": "Miracast_ApplicationName",
+  "Value": "Приложение"
+ },
+ {
+  "Key": "FirstPowerSaveNotification_Title",
+  "Value": "Включить режим энергосбережения?"
+ },
+ {
+  "Key": "DeviceCenter_SetPinned",
+  "Value": "Избранное"
+ },
+ {
+  "Key": "MiDrop_WaitingToSendFilesVideo",
+  "Value": "Ожидание отправки видео: {0}..."
+ },
+ {
+  "Key": "MiDrop_CancelTransferTitle",
+  "Value": "Отменить передачу"
+ },
+ {
+  "Key": "CameraException_RemoteCameraCloseTitle",
+  "Value": "На телефоне не включена камера на разных устройствах"
+ },
+ {
+  "Key": "Handoff_InstallContentYyb",
+  "Value": "Обнаружено, что «{0}» использует это приложение. Скачайте движок мобильных приложений и установите «{1}» на этот ПК, чтобы получить лучший опыт продолжения работы."
+ },
+ {
+  "Key": "ControlCenter_FunctionDisabledTip",
+  "Value": "Функция недоступна. Щёлкните правой кнопкой мыши, чтобы открыть настройки."
+ },
+ {
+  "Key": "MiTrust_AuthRiskChangeContent",
+  "Value": "Статус телефона изменился. Откройте «{0}» и введите пароль блокировки экрана, чтобы доверять этому компьютеру"
+ },
+ {
+  "Key": "MiracastDriverUpdate_Message",
+  "Value": "Обновите драйвер графики Intel до последней версии в Xiaomi PC Manager."
+ },
+ {
+  "Key": "DistFile_BusinessClipboard",
+  "Value": "Буфер обмена между устройствами"
+ },
+ {
+  "Key": "Func_HotSpotShare",
+  "Value": "Точка доступа"
+ },
+ {
+  "Key": "ClipboardSync_NoMoreTips",
+  "Value": "Больше не показывать"
+ },
+ {
+  "Key": "MiDrop_ConnectDeviceWlan",
+  "Value": "Перейдите в «{0}» и отключите мобильную точку доступа"
+ },
+ {
+  "Key": "MiDrop_ConnectDeviceBusy",
+  "Value": "Другое устройство занято"
+ },
+ {
+  "Key": "Miracast_VirtualDeviceErrorContent",
+  "Value": "Проверьте правильность установки Xiaomi PC Manager или перезагрузите компьютер и повторите попытку."
+ },
+ {
+  "Key": "NetCollab_AutoConnectSuccess",
+  "Value": "Автоматически включена личная точка доступа для подключения к «{0}». Лимит трафика одной сессии можно настроить на странице личной точки доступа телефона."
+ },
+ {
+  "Key": "Func_SystemOptimization",
+  "Value": "Оптимизировать"
+ },
+ {
+  "Key": "TouchpadGuide_Title",
+  "Value": "Настроить касания тачпада"
+ },
+ {
+  "Key": "PadShare_DesPadVersion",
+  "Value": "Обновите систему планшета и повторите попытку"
+ },
+ {
+  "Key": "LowPowerNotification_ActivatedContent",
+  "Value": "«{0}» перешло в режим энергосбережения. Режим отключится автоматически при 50% заряда или полной зарядке."
+ },
+ {
+  "Key": "MiDrop_ReceiveSuccessLivePhoto",
+  "Value": "Успешно получено живых фото: {0}"
+ },
+ {
+  "Key": "MiTrust_Cancel",
+  "Value": "Отмена"
+ },
+ {
+  "Key": "PadDragDrop_TransferTitle",
+  "Value": "Передача..."
+ },
+ {
+  "Key": "DriverOptimizeRestartContent",
+  "Value": "Драйверы оптимизированы: успешно — {0}, с ошибкой — {1}, требуется перезагрузка для применения — {2}. Перезагрузить сейчас?"
+ },
+ {
+  "Key": "TrayMenu_RemoteControlAddDevice",
+  "Value": "Удалённое управление — Добавить устройство"
+ },
+ {
+  "Key": "DeviceCenter_NoDeviceDes",
+  "Value": "Устройства не найдены. Убедитесь, что на устройстве включены сервисы взаимодействия устройств"
+ },
+ {
+  "Key": "DeviceCenter_NoDeviceNew",
+  "Value": "Нет доступных устройств"
+ },
+ {
+  "Key": "PowerRemoveNotification_Title",
+  "Value": "Питание отключено"
+ },
+ {
+  "Key": "CameraException_MiJiaDeviceOffline",
+  "Value": "Не удалось подключиться, камера не в сети"
+ },
+ {
+  "Key": "MiDrop_WaitingForReceiveShort",
+  "Value": "Ожидание получения"
+ },
+ {
+  "Key": "NetCollab_ConnectSuccess",
+  "Value": "Подключено к {0}"
+ }
+]
